@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loans - Smart Bank</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1d4350, #a43931);
+      color: white;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header, footer {
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.3);
+    }
+    main {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .loan-section {
+      margin: 25px 0;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 10px;
+      text-align: left;
+    }
+    h1, h2 {
+      color: #ffeb3b;
+      text-align: center;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔ ";
+      color: #00ffea;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #ff9800;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #e68a00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Bank - Loans</h1>
+  </header>
+
+  <main>
+    <h2>Choose the Right Loan for Your Needs</h2>
+
+    <!-- Home Loan Section -->
+    <div class="loan-section">
+      <h2>🏠 Home Loan</h2>
+      <ul>
+        <li>Interest Rate starting at 8.25% p.a.</li>
+        <li>Flexible repayment up to 30 years</li>
+        <li>Tax benefits under IT Act</li>
+        <li>Quick processing & approval</li>
+      </ul>
+      <a href="apply_home_loan.php" class="btn">Apply for Home Loan</a>
+    </div>
+
+    <!-- Car Loan Section -->
+    <div class="loan-section">
+      <h2>🚗 Car Loan</h2>
+      <ul>
+        <li>Low interest rates starting at 8.5% p.a.</li>
+        <li>Loan up to 90% of car value</li>
+        <li>Flexible EMI options</li>
+        <li>Both new & used cars eligible</li>
+      </ul>
+      <a href="apply_car_loan.php" class="btn">Apply for Car Loan</a>
+    </div>
+
+    <!-- Personal Loan Section -->
+    <div class="loan-section">
+      <h2>💳 Personal Loan</h2>
+      <ul>
+        <li>Instant approval and disbursal</li>
+        <li>Loan amount up to ₹20 Lakhs</li>
+        <li>No collateral required</li>
+        <li>Flexible repayment up to 5 years</li>
+      </ul>
+      <a href="apply_personal_loan.php" class="btn">Apply for Personal Loan</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Bank. All rights reserved.</p>
+  </footer>
+</body>
+</html>

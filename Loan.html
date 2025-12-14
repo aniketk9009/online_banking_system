@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Loan - SmartBank</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    header, footer {
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.3);
+      text-align: center;
+    }
+    main {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #ffeb3b;
+    }
+    .loan-types, .benefits, .eligibility {
+      margin: 25px 0;
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔ ";
+      color: #00ffea;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #ff9800;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-top: 20px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #e68a00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Apply for Loans Online</h1>
+  </header>
+
+  <main>
+    <section class="loan-types">
+      <h2>Types of Loans We Offer</h2>
+      <ul>
+        <li>Home Loan – Affordable rates & easy EMI</li>
+        <li>Personal Loan – Quick approval, minimal documents</li>
+        <li>Car Loan – Finance your dream vehicle</li>
+        <li>Education Loan – Support for higher studies</li>
+      </ul>
+    </section>
+
+    <section class="benefits">
+      <h2>Why Choose MyBank Loans?</h2>
+      <ul>
+        <li>Low interest rates starting from 7.5% p.a.</li>
+        <li>Instant online approval</li>
+        <li>Flexible repayment options up to 15 years</li>
+        <li>Minimal documentation process</li>
+      </ul>
+    </section>
+
+    <section class="eligibility">
+      <h2>Eligibility Criteria</h2>
+      <ul>
+        <li>Minimum age: 21 years</li>
+        <li>Steady income proof required</li>
+        <li>Valid KYC documents (Aadhaar, PAN, Salary Slip)</li>
+      </ul>
+      <a href="apply_loan.php" class="btn">Apply Now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SmartBank. All rights reserved.</p>
+  </footer>
+</body>
+</html>

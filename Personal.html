@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Banking - SmartBank</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: white;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header, footer {
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.3);
+    }
+    main {
+      padding: 40px 20px;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .service-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      width: 250px;
+      border-radius: 8px;
+      text-align: center;
+      transition: background 0.3s ease;
+      cursor: pointer;
+    }
+    .service-card:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+    a.service-card {
+      display: block;
+      text-decoration: none;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SmartBank - Personal Banking</h1>
+  </header>
+
+  <main>
+    <h2>Our Personal Banking Services</h2>
+    <p>Enjoy easy and secure banking at your fingertips.</p>
+
+    <div class="services">
+        <a href="Savingaccount.html" class="service-card">
+        Savings Account 
+      </a>
+        <a href="currentaccount.html" class="service-card">
+        Current Account
+      </a>
+        <a href="fixeddeposit.html" class="service-card">
+        Fixed Deposit
+      </a>
+    
+
+      <!-- Loan card clickable -->
+      <a href="loan-home,car&personal.html" class="service-card">
+        Loans - Home, Car & Personal
+      </a>
+
+        <a href="credit.html" class="service-card">
+        Credit / Debit Cards
+      </a>
+       <a href="mobilebanking.html" class="service-card">
+      Mobile Banking
+      </a>
+       <a href="upi&fundtransfer.html" class="service-card">
+      UPI & Fund Transfer
+      </a>
+  
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 SmartBank. All rights reserved.</p>
+  </footer>
+</body>
+</html>

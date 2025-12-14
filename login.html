@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" >
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login • BankX</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card auth-card">
+      <h1 class="title">BankX मध्ये लॉगिन</h1>
+      <p class="subtitle">तुमचे यूजरनेम आणि पासवर्ड वापरा</p>
+
+      <form class="form" method="post" action="login.php" autocomplete="off">
+        <input class="input" name="username" placeholder="Username" required>
+        <input class="input" name="password" type="password" placeholder="Password" required>
+        <!-- backend साठी csrf hidden input नंतर add करायचा -->
+        <div class="row" style="margin-top:12px;">
+          <button class="btn btn-primary" type="submit">Login</button>
+          <a class="btn" href="register.html">Create account</a>
+        </div>
+      </form>
+
+      <p class="footer-note">© <span id="year"></span> BankX</p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

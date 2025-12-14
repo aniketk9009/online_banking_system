@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard • BankX</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo"></div>
+        <div class="name">BankX</div>
+      </div>
+      <nav class="nav">
+        <span class="badge">Hi, DemoUser</span>
+        <a class="btn" href="history.html">History</a>
+        <a class="btn btn-danger" href="logout.php">Logout</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h1 class="title">Dashboard</h1>
+      <p class="subtitle">Account overview</p>
+
+      <div class="grid" style="margin-top:16px;">
+        <div class="card stat">
+          <div class="value">₹12,500.00</div>
+          <div class="label">Balance</div>
+        </div>
+        <div class="card stat">
+          <div class="value">₹45,000.00</div>
+          <div class="label">Total Deposits</div>
+        </div>
+        <div class="card stat">
+          <div class="value">₹5,200.00</div>
+          <div class="label">Total Withdrawals</div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:18px;">Quick Transaction</h3>
+      <form class="form" method="post" action="transaction.php" autocomplete="off">
+        <div class="row3">
+          <select class="input" name="type" required>
+            <option value="deposit">Deposit</option>
+            <option value="withdraw">Withdraw</option>
+            <option value="transfer">Transfer</option>
+          </select>
+          <input class="input" name="amount" type="number" step="0.01" placeholder="Amount" required>
+          <input class="input" name="receiver" placeholder="Receiver username (for transfer)">
+        </div>
+        <input class="input" name="note" placeholder="Note (optional)">
+        <div style="margin-top:10px;">
+          <button class="btn btn-success" type="submit">Submit</button>
+          <a class="btn" href="history.html">View History</a>
+        </div>
+      </form>
+    </section>
+
+    <p class="footer" style="margin-top:18px">© <span id="year3"></span> BankX</p>
+  </div>
+
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>

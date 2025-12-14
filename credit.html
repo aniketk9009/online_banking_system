@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit & Debit Cards - Smart Bank</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #373b44, #4286f4);
+      color: white;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header, footer {
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.3);
+    }
+    main {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card-section {
+      margin: 25px 0;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 10px;
+      text-align: left;
+    }
+    h1, h2 {
+      color: #ffeb3b;
+      text-align: center;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔ ";
+      color: #00ffea;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #ff9800;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #e68a00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Smart Bank - Credit & Debit Cards</h1>
+  </header>
+
+  <main>
+    <h2>Choose the Right Card for Your Lifestyle</h2>
+
+    <!-- Credit Card Section -->
+    <div class="card-section">
+      <h2>💳 Credit Cards</h2>
+      <ul>
+        <li>Reward Points on every purchase</li>
+        <li>Cashback & Discount Offers</li>
+        <li>Travel & Shopping Benefits</li>
+        <li>Convert big purchases into EMI</li>
+      </ul>
+      <a href="apply_credit_card.php" class="btn">Apply for Credit Card</a>
+    </div>
+
+    <!-- Debit Card Section -->
+    <div class="card-section">
+      <h2>🏦 Debit Cards</h2>
+      <ul>
+        <li>Linked with your Savings/Current Account</li>
+        <li>Free ATM Withdrawals at Smart Bank ATMs</li>
+        <li>Online Shopping & UPI Payments</li>
+        <li>Zero Liability on Lost Card (report immediately)</li>
+      </ul>
+      <a href="apply_debit_card.php" class="btn">Apply for Debit Card</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Bank. All rights reserved.</p>
+  </footer>
+</body>
+</html>

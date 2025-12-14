@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register • BankX</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card auth-card">
+      <h1 class="title">नवीन अकाउंट तयार करा</h1>
+      <p class="subtitle">सुरक्षित signup — नंतर PHP बॅकएंड कनेक्ट करा</p>
+
+      <form class="form" method="post" action="register.php" autocomplete="off">
+        <input class="input" name="username" placeholder="Username" required>
+        <input class="input" name="email" type="email" placeholder="Email" required>
+        <div class="row">
+          <input class="input" name="password" type="password" placeholder="Password" required>
+          <input class="input" name="confirm" type="password" placeholder="Confirm password" required>
+        </div>
+        <!-- backend साठी csrf hidden input नंतर add करायचा -->
+        <div style="margin-top:12px;">
+          <button class="btn btn-primary" type="submit">Create Account</button>
+          <a class="btn" href="login.html">Already have account?</a>
+        </div>
+      </form>
+
+      <p class="footer-note">© <span id="year2"></span> BankX</p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

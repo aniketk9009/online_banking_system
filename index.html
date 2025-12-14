@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Banking System</title>
+  <link rel="stylesheet" href="assts/styles.css">
+  <style>
+    /* Body and Background */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: white;
+      text-align: center;
+      
+      /* Background with gradient overlay */
+      background: linear-gradient(to right, rgba(44,62,80,0.7), rgba(76,161,175,0.7)),
+                  url('download.png') no-repeat center center fixed;
+      background-size: cover; /* Ensures full coverage */
+    }
+
+    /* Header */
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Navigation links */
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      background: rgba(255,255,255,0.1);
+      padding: 10px 20px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    /* Search box */
+    .search-box {
+      position: relative;
+    }
+
+    .search-box input {
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    /* Menu button */
+    .menu-btn {
+      font-size: 24px;
+      background: none;
+      border: none;
+      color: white;
+      cursor: pointer;
+      margin-left: 20px;
+    }
+
+    /* Side Menu */
+    .side-menu {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.9);
+      overflow-x: hidden;
+      transition: 0.4s;
+      padding-top: 60px;
+      z-index: 1000;
+    }
+
+    .side-menu a {
+      display: block;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-size: 18px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .side-menu a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 25px;
+      font-size: 36px;
+      cursor: pointer;
+    }
+
+    /* Main content */
+    main {
+      padding: 60px 20px;
+    }
+
+    main h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    main p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: #ff9800;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #e68a00;
+    }
+
+    /* Footer */
+    footer {
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.3);
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    /* Services Section */
+    .services {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .services .btn {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid white;
+      font-size: 14px;
+      padding: 10px 20px;
+    }
+
+    .services .btn:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    /* Responsive for mobile */
+    @media (max-width: 768px) {
+      main h2 {
+        font-size: 28px;
+      }
+      main p {
+        font-size: 16px;
+      }
+      .services {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>SmartBank</h1>
+    <div class="search-box">
+      <input type="text" placeholder="Search...">
+      <button class="menu-btn" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <!-- Main content -->
+  <main>
+    <h2>Safe, Secure & Fast Banking</h2>
+    <p>Manage your account, transfer money and track transactions anytime.</p>
+    <a href="login.html" class="btn">Get Started</a>
+
+    <!-- Services Section -->
+    <div class="services">
+      <a href="SB.html" class="btn">Online SB Account</a>
+      <a href="Loan.html" class="btn">Online Loan</a>
+      <a href="Helpline.html" class="btn">Helpline</a>
+      <a href="Investor.html" class="btn">Investor Relation</a>
+      <a href="ATM.html" class="btn">Branch/ATM Locator</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 SmartBank. All rights reserved.</p>
+  </footer>
+
+  <!-- Side Menu -->
+  <div id="sideMenu" class="side-menu">
+    <span class="close-btn" onclick="closeMenu()">&times;</span>
+    <a href="InternetBanking.html">Internet Banking</a>
+    <a href="Personal.html">Personal</a>
+    <a href="Corporate.html">Corporate</a>
+    <a href="MSME.HTML">MSME</a>
+    <a href="Agriculture.html">Agriculture</a>
+    <a href="NRI.Html">NRI Service</a>
+    <a href="Treasury.html">Treasury</a>
+    <a href="Important Links/Sites.html">Important Links/Sites</a>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function openMenu() {
+      document.getElementById("sideMenu").style.width = "250px";
+    }
+    function closeMenu() {
+      document.getElementById("sideMenu").style.width = "0";
+    }
+  </script>
+</body>
+</html>
